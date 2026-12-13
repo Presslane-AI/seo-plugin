@@ -1,0 +1,17 @@
+{
+  "name": "presslane",
+  "owner": {
+    "name": "Presslane",
+    "email": "support@presslane.ai"
+  },
+  "metadata": {
+    "description": "Presslane's plugins for Cursor."
+  },
+  "plugins": [
+    {
+      "name": "presslane-seo",
+      "description": "SEO for print and embroidery shops, with real search data behind every answer.",
+      "source": "plugins/presslane-seo"
+    }
+  ]
+}

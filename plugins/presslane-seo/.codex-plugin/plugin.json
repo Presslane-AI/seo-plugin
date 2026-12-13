@@ -1,0 +1,49 @@
+{
+  "name": "presslane-seo",
+  "version": "1.0.0",
+  "description": "Research keywords and competitors, audit sites, track rankings and AI visibility, and use connected Search Console data from your AI assistant.",
+  "author": {
+    "name": "Presslane",
+    "url": "https://presslane.ai"
+  },
+  "homepage": "https://seo.presslane.ai",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "keyword-research",
+    "serp",
+    "site-audit",
+    "backlinks",
+    "search-console",
+    "rank-tracking",
+    "local-seo",
+    "ai-visibility"
+  ],
+  "repository": "https://github.com/njerucyrus/presslane-seo-plugin",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Presslane SEO",
+    "shortDescription": "SEO for print and embroidery shops.",
+    "longDescription": "Get your shop found on Google and recommended by AI.\n\nWith the Presslane SEO plugin, your assistant uses real search data and your saved project to give advice that fits your shop, not generic tips.\n\nResearch keywords, analyze competitors and backlinks, run technical site audits, and track AI visibility from the chat.\n\nOther capabilities: rank tracking, local SEO and Google Maps rankings, Google Search Console and Google Analytics insights, AI prompt tracking, content gap analysis, and shareable SEO reports.",
+    "developerName": "Presslane",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Keyword research",
+      "Competitor analysis",
+      "Site audits",
+      "Search Console"
+    ],
+    "websiteURL": "https://presslane.ai",
+    "privacyPolicyURL": "https://presslane.ai/privacy-policy",
+    "termsOfServiceURL": "https://presslane.ai/terms",
+    "defaultPrompt": [
+      "Research keywords for my shop and shortlist the best opportunities.",
+      "Audit my site and give me a one-page report with a single next action.",
+      "Track my rankings for these keywords and summarize what changed."
+    ],
+    "supportURL": "https://seo.presslane.ai/guides",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

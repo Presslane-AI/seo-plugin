@@ -1,0 +1,27 @@
+{
+  "name": "presslane-seo",
+  "version": "1.0.0",
+  "description": "Research keywords and competitors, audit sites, track rankings and AI visibility, and use connected Search Console data from your AI assistant.",
+  "author": {
+    "name": "Presslane",
+    "email": "support@presslane.ai"
+  },
+  "homepage": "https://seo.presslane.ai",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "keyword-research",
+    "serp",
+    "site-audit",
+    "backlinks",
+    "search-console",
+    "rank-tracking",
+    "local-seo",
+    "ai-visibility"
+  ],
+  "repository": "https://github.com/njerucyrus/presslane-seo-plugin",
+  "displayName": "Presslane SEO",
+  "logo": "assets/icon.png",
+  "skills": "skills",
+  "mcpServers": ".mcp.json"
+}

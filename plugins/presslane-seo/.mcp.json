@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "presslane-seo": {
+      "type": "http",
+      "url": "https://seo.presslane.ai/mcp"
+    }
+  }
+}

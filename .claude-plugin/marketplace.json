@@ -1,0 +1,16 @@
+{
+  "name": "presslane",
+  "owner": {
+    "name": "Presslane",
+    "url": "https://presslane.ai"
+  },
+  "description": "Presslane's plugins for Claude.",
+  "plugins": [
+    {
+      "name": "presslane-seo",
+      "description": "SEO for print and embroidery shops, with real search data behind every answer.",
+      "source": "./plugins/presslane-seo",
+      "category": "SEO"
+    }
+  ]
+}
