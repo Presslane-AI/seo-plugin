@@ -23,14 +23,14 @@ You need a Presslane SEO login. Presslane sets one up for each shop it works wit
 **Claude Code.** Run these two commands inside Claude Code:
 
 ```text
-/plugin marketplace add njerucyrus/presslane-seo-plugin
+/plugin marketplace add presslane-ai/seo-plugin
 /plugin install presslane-seo@presslane
 ```
 
 **Codex.** Run these in your terminal:
 
 ```bash
-codex plugin marketplace add njerucyrus/presslane-seo-plugin
+codex plugin marketplace add presslane-ai/seo-plugin
 codex plugin add presslane-seo@presslane
 ```
 
